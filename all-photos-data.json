@@ -12834,4 +12834,134 @@
   "searchKeywords": "ZARA silver rhinestone multi buckle slide women sandals shoes",
   "visualTags": "ZARA silver rhinestone multi buckle slide women sandals shoes"
 }
+,
+{
+  "id": "batch29-curtain-leaf-print",
+  "batch": "Batch 29",
+  "name": "Leaf Print Window Curtains",
+  "price": 1500,
+  "category": "Home & bedding",
+  "image": "assets/products/batch29/curtain-leaf-print-1.jpg",
+  "images": [
+    "assets/products/batch29/curtain-leaf-print-1.jpg",
+    "assets/products/batch29/curtain-leaf-print-2.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/curtain-leaf-print-1.jpg",
+  "caption": "Leaf Print Window Curtains @ KSh 1,500",
+  "stockStatus": "in",
+  "searchKeywords": "leaf print window curtains pair eyelet curtain panels",
+  "visualTags": "leaf print window curtains pair eyelet curtain panels"
+},
+{
+  "id": "batch29-curtain-maroon-plaid",
+  "batch": "Batch 29",
+  "name": "Maroon Plaid Window Curtains",
+  "price": 1500,
+  "category": "Home & bedding",
+  "image": "assets/products/batch29/curtain-maroon-plaid-1.jpg",
+  "images": [
+    "assets/products/batch29/curtain-maroon-plaid-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/curtain-maroon-plaid-1.jpg",
+  "caption": "Maroon Plaid Window Curtains @ KSh 1,500",
+  "stockStatus": "in",
+  "searchKeywords": "maroon plaid window curtains pair eyelet curtain panels",
+  "visualTags": "maroon plaid window curtains pair eyelet curtain panels"
+},
+{
+  "id": "batch29-curtain-black-diamond",
+  "batch": "Batch 29",
+  "name": "Black and Grey Diamond Window Curtains",
+  "price": 1500,
+  "category": "Home & bedding",
+  "image": "assets/products/batch29/curtain-black-diamond-1.jpg",
+  "images": [
+    "assets/products/batch29/curtain-black-diamond-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/curtain-black-diamond-1.jpg",
+  "caption": "Black and Grey Diamond Window Curtains @ KSh 1,500",
+  "stockStatus": "in",
+  "searchKeywords": "black grey diamond window curtains pair eyelet curtain panels",
+  "visualTags": "black grey diamond window curtains pair eyelet curtain panels"
+},
+{
+  "id": "batch29-loveyin-ai160st-speaker",
+  "batch": "Batch 29",
+  "name": "Loveyin AI-160ST Wireless Speaker",
+  "price": 800,
+  "category": "Appliances & electronics",
+  "image": "assets/products/batch29/loveyin-ai160st-speaker-1.jpg",
+  "images": [
+    "assets/products/batch29/loveyin-ai160st-speaker-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/loveyin-ai160st-speaker-1.jpg",
+  "caption": "Loveyin AI-160ST Wireless Speaker @ KSh 800",
+  "stockStatus": "in",
+  "searchKeywords": "Loveyin AI-160ST orange black portable wireless speaker green box",
+  "visualTags": "Loveyin AI-160ST orange black portable wireless speaker green box"
+},
+{
+  "id": "batch29-dv1211s-red-wireless-speaker",
+  "batch": "Batch 29",
+  "name": "DV-1211S Red Wireless Speaker",
+  "price": 6000,
+  "category": "Appliances & electronics",
+  "image": "assets/products/batch29/dv1211s-red-wireless-speaker-1.jpg",
+  "images": [
+    "assets/products/batch29/dv1211s-red-wireless-speaker-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/dv1211s-red-wireless-speaker-1.jpg",
+  "caption": "DV-1211S Red Wireless Speaker @ KSh 6,000",
+  "stockStatus": "in",
+  "searchKeywords": "DV-1211S red portable wireless speaker yellow box",
+  "visualTags": "DV-1211S red portable wireless speaker yellow box"
+},
+{
+  "id": "batch29-black-sphere-rgb-speaker",
+  "batch": "Batch 29",
+  "name": "Black Sphere Bluetooth Speaker",
+  "price": 750,
+  "category": "Appliances & electronics",
+  "image": "assets/products/batch29/black-sphere-rgb-speaker-1.jpg",
+  "images": [
+    "assets/products/batch29/black-sphere-rgb-speaker-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/black-sphere-rgb-speaker-1.jpg",
+  "caption": "Black Sphere Bluetooth Speaker @ KSh 750",
+  "stockStatus": "in",
+  "searchKeywords": "black sphere RGB wireless Bluetooth speaker grey box",
+  "visualTags": "black sphere RGB wireless Bluetooth speaker grey box"
+},
+{
+  "id": "batch29-potato-chipper-huanpu",
+  "batch": "Batch 29",
+  "name": "HUANPU Potato Chipper",
+  "price": 3000,
+  "category": "Kitchenware",
+  "image": "assets/products/batch29/potato-chipper-huanpu-1.jpg",
+  "images": [
+    "assets/products/batch29/potato-chipper-huanpu-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/potato-chipper-huanpu-1.jpg",
+  "caption": "HUANPU Potato Chipper @ KSh 3,000",
+  "stockStatus": "in",
+  "searchKeywords": "HUANPU potato chipper stainless steel plunger cutter kitchen helper green box",
+  "visualTags": "HUANPU potato chipper stainless steel plunger cutter kitchen helper green box"
+},
+{
+  "id": "batch29-potato-chipper-blue",
+  "batch": "Batch 29",
+  "name": "Blue Lever Potato Chipper",
+  "price": 1500,
+  "category": "Kitchenware",
+  "image": "assets/products/batch29/potato-chipper-blue-1.jpg",
+  "images": [
+    "assets/products/batch29/potato-chipper-blue-1.jpg"
+  ],
+  "thumb": "assets/thumbs/batch29/potato-chipper-blue-1.jpg",
+  "caption": "Blue Lever Potato Chipper @ KSh 1,500",
+  "stockStatus": "in",
+  "searchKeywords": "blue scissor lever potato chipper cutter kitchen helper white box",
+  "visualTags": "blue scissor lever potato chipper cutter kitchen helper white box"
+}
 ]
